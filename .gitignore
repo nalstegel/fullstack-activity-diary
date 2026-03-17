@@ -1,0 +1,21 @@
+# --- Čelni del (React/Node) ---
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# --- Zaledje (Java/Spring Boot) ---
+backend/target/
+*.jar
+*.war
+
+# --- Sistemske datoteke (Mac) ---
+.DS_Store
+
+# --- Urejevalniki (IntelliJ, VS Code) ---
+.idea/
+*.iml
+.vscode/
+
+# --- Baza in varnost ---
+postgres_data/
+.env
